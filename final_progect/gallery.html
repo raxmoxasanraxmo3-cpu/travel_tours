@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    
+    .gallery {
+    display: flex;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 50px;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+    margin: 90px;
+
+
+    
+
+}
+body{
+    background-color:#fef8ff ;
+
+}
+
+
+ .gallery img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    transition: var(--transition);
+    border-radius: 50px  40px ; 
+    
+
+} 
+         @media (max-width: 768px) {
+
+  nav {
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px;
+  }
+
+  nav a {
+    padding: 8px;
+    font-size: 14px;
+  }
+
+}
+   
+          nav { 
+    background-color: #0b0f19; 
+    padding: 15px 50px;
+    display: flex;
+    justify-content: flex-end; 
+    align-items: center;
+    gap: 4px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+
+nav .logo, nav h1 {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+nav .nav-links {
+    display: flex;
+    gap: 3px; 
+    align-items: center;
+}
+
+
+nav a {
+    color: #ffffff !important;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 8px 16px;
+    transition: all 0.3s ease;
+}
+
+ 
+
+nav a.active, nav a:hover {
+    background-color: #1d4ed8; 
+    color: #ffffff !important;
+    border-radius: 3px;
+}
+      .foo{
+            text-align: center;
+            font-weight: bold;
+            font-size: large;
+            color: #5b92e5;
+        }
+   .img{
+    background-color: #e4e0e0;
+    border-radius: 20px ;
+    width: 300px;
+    box-shadow: 0 4px 20px #657;
+    text-align: center;
+   
+  
+   
+
+    .gallery  {
+        font-family: Arial, Helvetica, sans-serif;
+        border-radius: 30px;
+    }
+
+    .gallery ,img{
+        height: 200px;
+        width: 200px;
+         padding: 40px;
+         margin: 20px;
+          border-radius: 5px 8px; 
+         border-radius: 30px ;
+         object-fit: cover;
+
+    }
+    .gallery:hover{
+        transform: scale(0.3);
+    }
+    p{
+        font-weight: bold;
+        padding-bottom: 2px;
+        
+    }
+       
+    
+    }
+     body{background: linear-gradient(135deg, #a6bef2 0%, #f5c9a2 100%);}
+
+
+    </style>
+</head>
+<body>
+    <header>
+     <nav>
+        <a href="index.html">Home</a>
+        <a href="gallery.html">gallery</a>
+        <a href="Booking.html">Booking</a>
+        <a href="about.html">about us</a>
+        <a href="cinematic_hero.html">Cinematic</a>
+        <a href="Safety.html">Safety</a>
+        <a href="modes.html">Modes</a>
+    </nav>
+    </header>
+    <main>
+        <h2></h2>
+        <div class="gallery">
+            <div class="img"><img src="https://i.pinimg.com/1200x/f0/4e/7d/f04e7d9ef3b65465f874c7b43aaf2424.jpg" alt="">
+                <h2>Camping&Nature</h2>
+                <p>Explore beatiful,forest</p>
+                <h4>$2,400</h4>
+            </div>
+            <div class="img"><img src="https://i.pinimg.com/736x/8d/e1/03/8de10384b0f082ed1cf85eb15441f182.jpg" alt="">
+           <h2>Beaches&Relaxation</h2>
+           <p>Feel the ocean breeze and relax</p>
+           <h4>$5,800</h4>
+            </div>
+            <div class="img"><img src="https://i.pinimg.com/1200x/4c/84/86/4c8486677b078e306e814b613df717ff.jpg" alt="">
+                <h2>History& culture</h2>
+                <p>Discore History,place amazing </p>
+                <h4>$8,200</h4>
+            </div>
+            <div class="img"><img src="https://i.pinimg.com/736x/7a/cd/8a/7acd8ad298f87e4ef23250711167cadd.jpg" alt="">
+                <h2>History& Monument</h2>
+                <p>Explore ancient civilation and word</p>
+                <h4>$6,100</h4>
+            </div>
+            <div class="img"><img src="https://i.pinimg.com/736x/f4/f6/9a/f4f69a7238e7b0fd27839f540373e96f.jpg" alt="">
+                <h2>Luxury Getaways</h2>
+                <p>Enjoy luxurios Destination and unfogettable </p>
+                <h4>$3,700</h4>
+            </div>
+           <div class="img"><img src="https://i.pinimg.com/736x/51/9c/9c/519c9c61db6b94edd033768bcc1634b3.jpg" alt="">
+            <h2>Desert& Adventures</h2>
+            <p>Go on excinting desert safaris and experiences</p>
+            <h4>$9,100</h4>
+        </div>
+            </div>
+        </div>
+    </main>
+       <footer class="foo">
+            <p>&copy Travel co.ALL RIghts Reseved</p>
+        </footer>
+</body>
+</html>

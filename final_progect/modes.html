@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        .con {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 20px;
+            gap: 20px;
+            justify-content: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .con > div {
+            border-radius: 12px;
+            border: 1px solid #747272;
+            padding: 30px 20px;
+            background-color: #cbc8c8;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            
+            flex: 1 1 calc(33.333% - 20px); 
+            box-sizing: border-box;
+            min-width: 280px;
+            
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+            img {
+            width: 100%;
+            max-width: 300px;
+            height: 220px;
+            border-radius: 20px;
+            border: 5px solid #eee;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+          body{background: linear-gradient(135deg, #a6bef2 0%, #f5c9a2 100%);}
+          body{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: larger;
+          }
+
+          
+        @media (max-width: 768px) {
+
+  nav {
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px;
+  }
+
+  nav a {
+    padding: 8px;
+    font-size: 14px;
+  }
+
+}
+            nav { 
+    background-color: #0b0f19; 
+    padding: 15px 50px; 
+    display: flex;
+    justify-content: flex-end; 
+    align-items: center; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    padding-left: 100px;
+}
+   
+
+nav a {
+    color: #ffffff !important;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 8px 16px;
+    transition: all 0.3s ease;
+}
+        
+    nav .logo, nav h1 {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+    nav .nav-links {
+    display: flex;
+    gap: 3px; 
+    align-items: center;
+}
+
+
+    
+     
+
+.nav a.active, nav a:hover {
+    background-color: #1d4ed8; 
+    color: #ffffff !important;
+    border-radius: 6px;
+}
+
+    </style>
+</head>
+<body>
+       <header>
+        
+     <nav>
+        <a href="index.html">Home</a>
+        <a href="gallery.html">gallery</a>
+        <a href="Booking.html">Booking</a>
+        <a href="about.html">about us</a>
+        <a href="cinematic_hero.html">Cinematic</a>
+        <a href="Safety.html">Safety</a>
+        <a href="modes.html">Modes</a>
+    </nav>
+    </header>
+    
+        <div class="con">
+            
+            <div style="flex: 1 1 100%; max-width: 100%;">
+                <h1>Our Modes of Transport</h1>
+                <p>"We provide diverse, reliable, and comfortable transportation options by land, air, and sea to take you wherever you need to go."</p>
+            </div>
+       
+            <div>
+                <h3>🚗 Land Transport (Buses & Cars)</h3>
+                <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?q=80&w=300&h=220&fit=crop" alt="Bus Transport">
+                <p>Travel comfortably across cities with our modern, air-conditioned buses and luxury private cars equipped with professional drivers.</p>
+            </div>
+
+            <div>
+                <h3>✈️ Air Travel (Flights)</h3>
+                <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=300&h=220&fit=crop" alt="Air Travel">
+                <p>Reach your destination faster and safer. We partner with top airlines to offer you affordable domestic and international flight bookings.</p>
+            </div>
+               
+            <div>
+                <h3>🚢 Sea Travel (Ferries & Ships)</h3>
+                <img src="https://i.pinimg.com/1200x/45/f5/b7/45f5b7ba025092b8c84639f14405bd4c.jpg" alt="sea">
+                <p>Experience an amazing journey across the ocean with our secure cruise lines, fast passenger ferries, and coastal transport services.</p>
+            </div>
+
+        </div>
+    </main>
+</body>
+</html>
